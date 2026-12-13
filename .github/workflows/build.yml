@@ -2,7 +2,7 @@ name: build
 
 on:
   push:
-    branches: [main, master]
+    branches: [main, master, b210-tea-ambe]
     tags: ["v*"]
   workflow_dispatch:
 
@@ -52,7 +52,7 @@ jobs:
           - name: windows-x86_64
             os: windows-2022
             target: x86_64-pc-windows-msvc
-            features: --no-default-features --features native,limesdr,stt,mcp,agent,sandbox
+            features: --no-default-features --features native,limesdr,stt,mcp,agent,sandbox,tea,ambe
             installers: msi
 
     steps:
